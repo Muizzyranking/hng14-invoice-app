@@ -1,0 +1,24 @@
+.title {
+	font-size: 1.25rem;
+	font-weight: 700;
+	color: var(--text-primary);
+	margin-bottom: 12px;
+}
+
+.message {
+	font-size: 0.8125rem;
+	color: var(--text-secondary);
+	line-height: 1.8;
+	margin-bottom: 24px;
+}
+
+.message strong {
+	color: var(--text-primary);
+}
+
+.actions {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 8px;
+}

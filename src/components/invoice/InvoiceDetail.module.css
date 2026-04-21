@@ -1,0 +1,347 @@
+.page {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	max-width: 780px;
+	margin: 0 auto;
+	width: 100%;
+	padding-bottom: 80px;
+}
+
+@media (min-width: 768px) {
+	.page {
+		padding-bottom: 0;
+	}
+}
+
+.backBtn {
+	display: flex;
+	align-items: center;
+	gap: 24px;
+	font-size: 0.8125rem;
+	font-weight: 700;
+	color: var(--text-primary);
+	background: none;
+	border: none;
+	cursor: pointer;
+	width: fit-content;
+	transition: color 0.2s ease;
+	font-family: "League Spartan", sans-serif;
+}
+
+.backBtn:hover {
+	color: var(--text-muted);
+}
+
+.statusBar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background-color: var(--bg-card);
+	border-radius: 8px;
+	padding: 20px 24px;
+}
+
+.statusLeft {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	gap: 16px;
+}
+
+.statusLabel {
+	font-size: 0.8125rem;
+	color: var(--text-secondary);
+}
+
+.statusActions {
+	display: none;
+}
+
+@media (min-width: 768px) {
+	.statusBar {
+		padding: 20px 32px;
+	}
+
+	.statusLeft {
+		width: auto;
+		justify-content: flex-start;
+	}
+
+	.statusActions {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+	}
+}
+
+.body {
+	background-color: var(--bg-card);
+	border-radius: 8px;
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+@media (min-width: 768px) {
+	.body {
+		padding: 48px;
+	}
+}
+
+.topInfo {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+@media (min-width: 768px) {
+	.topInfo {
+		flex-direction: row;
+		justify-content: space-between;
+	}
+}
+
+.invoiceId {
+	font-size: 0.8125rem;
+	font-weight: 700;
+	color: var(--text-primary);
+}
+
+.invoiceId span {
+	color: #7e88c3;
+}
+
+.invoiceDesc {
+	font-size: 0.8125rem;
+	color: var(--text-secondary);
+	margin-top: 4px;
+}
+
+.senderAddress {
+	font-size: 0.8125rem;
+	color: var(--text-secondary);
+	line-height: 1.8;
+}
+
+@media (min-width: 768px) {
+	.senderAddress {
+		text-align: right;
+	}
+}
+
+/* Meta grid */
+.metaGrid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 32px;
+}
+
+@media (min-width: 768px) {
+	.metaGrid {
+		grid-template-columns: 1fr 1fr 1fr;
+	}
+}
+
+.metaItem {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.metaLabel {
+	font-size: 0.8125rem;
+	color: var(--text-secondary);
+}
+
+.metaValue {
+	font-size: 0.9375rem;
+	font-weight: 700;
+	color: var(--text-primary);
+}
+
+.metaAddress {
+	font-size: 0.8125rem;
+	color: var(--text-secondary);
+	line-height: 1.8;
+	margin-top: 4px;
+}
+
+.itemsTable {
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.itemsBody {
+	background-color: var(--bg-input);
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+@media (min-width: 768px) {
+	.itemsBody {
+		padding: 32px;
+	}
+}
+
+.tableHeader {
+	display: none;
+}
+
+@media (min-width: 768px) {
+	.tableHeader {
+		display: grid;
+		grid-template-columns: 1fr 64px 100px 100px;
+		gap: 16px;
+		font-size: 0.8125rem;
+		color: var(--text-secondary);
+		margin-bottom: 8px;
+	}
+
+	.tableHeader span:nth-child(2) {
+		text-align: center;
+	}
+
+	.tableHeader span:nth-child(3),
+	.tableHeader span:nth-child(4) {
+		text-align: right;
+	}
+}
+
+.itemRow {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.itemLeft {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.itemName {
+	font-size: 0.8125rem;
+	font-weight: 700;
+	color: var(--text-primary);
+}
+
+.itemQtyPrice {
+	font-size: 0.8125rem;
+	font-weight: 700;
+	color: var(--text-secondary);
+}
+
+.itemTotal {
+	font-size: 0.8125rem;
+	font-weight: 700;
+	color: var(--text-primary);
+}
+
+/* Desktop item row */
+.itemRowDesktop {
+	display: none;
+}
+
+@media (min-width: 768px) {
+	.itemRow {
+		display: none;
+	}
+
+	.itemRowDesktop {
+		display: grid;
+		grid-template-columns: 1fr 64px 100px 100px;
+		gap: 16px;
+		align-items: center;
+	}
+
+	.itemRowDesktop .itemName {
+		font-size: 0.8125rem;
+	}
+
+	.itemRowDesktop .itemQty {
+		font-size: 0.8125rem;
+		font-weight: 700;
+		color: var(--text-secondary);
+		text-align: center;
+	}
+
+	.itemRowDesktop .itemPrice {
+		font-size: 0.8125rem;
+		color: var(--text-secondary);
+		text-align: right;
+	}
+
+	.itemRowDesktop .itemTotal {
+		text-align: right;
+	}
+}
+
+.grandTotal {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 24px;
+	background-color: #373b53;
+}
+
+[data-theme="dark"] .grandTotal {
+	background-color: #0c0e16;
+}
+
+@media (min-width: 768px) {
+	.grandTotal {
+		padding: 24px 32px;
+	}
+}
+
+.grandTotalLabel {
+	font-size: 0.8125rem;
+	color: #ffffff;
+}
+
+.grandTotalAmount {
+	font-size: 1.5rem;
+	font-weight: 700;
+	color: #ffffff;
+}
+
+.mobileActions {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 8px;
+	padding: 20px 24px;
+	background-color: var(--bg-card);
+	z-index: 30;
+	box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+	.mobileActions {
+		display: none;
+	}
+}
+
+.notFound {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+	padding: 96px 24px;
+	text-align: center;
+}
+
+.notFoundText {
+	font-size: 0.8125rem;
+	color: var(--text-secondary);
+}
