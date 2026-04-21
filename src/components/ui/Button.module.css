@@ -1,0 +1,71 @@
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 16px 24px;
+	border-radius: 24px;
+	font-family: "League Spartan", sans-serif;
+	font-size: 0.8125rem;
+	font-weight: 700;
+	border: none;
+	cursor: pointer;
+	transition:
+		background-color 0.2s ease,
+		color 0.2s ease;
+	white-space: nowrap;
+	text-decoration: none;
+}
+
+.btn:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.primary {
+	background-color: #7c5dfa;
+	color: #ffffff;
+}
+.primary:hover:not(:disabled) {
+	background-color: #9277ff;
+}
+
+.secondary {
+	background-color: var(--bg-input);
+	color: var(--text-secondary);
+}
+.secondary:hover:not(:disabled) {
+	background-color: var(--border-color);
+}
+
+.danger {
+	background-color: #ec5757;
+	color: #ffffff;
+}
+.danger:hover:not(:disabled) {
+	background-color: #ff9797;
+}
+
+.draft {
+	background-color: #373b53;
+	color: #888eb0;
+}
+.draft:hover:not(:disabled) {
+	background-color: #0c0e16;
+}
+
+.dark .draft {
+	background-color: #252945;
+	color: #dfe3fa;
+}
+.dark .draft:hover:not(:disabled) {
+	background-color: #0c0e16;
+}
+
+.edit {
+	background-color: var(--bg-input);
+	color: var(--text-muted);
+}
+.edit:hover:not(:disabled) {
+	background-color: var(--border-color);
+}
