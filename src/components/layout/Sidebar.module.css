@@ -1,0 +1,140 @@
+.sidebar {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	background-color: #373b53;
+	position: relative;
+	z-index: 100;
+	width: 100%;
+	height: 72px;
+}
+
+.logoWrapper {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 72px;
+	height: 72px;
+	background-color: #7c5dfa;
+	border-radius: 0 20px 20px 0;
+	overflow: hidden;
+	flex-shrink: 0;
+}
+
+.logoBottom {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	height: 50%;
+	background-color: #9277ff;
+	border-radius: 20px 0 0 0;
+}
+
+.logo {
+	position: relative;
+	z-index: 1;
+	width: 28px;
+	height: 28px;
+}
+
+.controls {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+}
+
+.themeBtn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 72px;
+	height: 72px;
+	color: #858bb2;
+	transition: color 0.2s ease;
+	cursor: pointer;
+	background: none;
+	border: none;
+}
+
+.themeBtn:hover {
+	color: #ffffff;
+}
+
+.divider {
+	width: 1px;
+	height: 72px;
+	background-color: #494e6e;
+}
+
+.avatarWrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 72px;
+	height: 72px;
+}
+
+.avatar {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 2px solid transparent;
+	transition: border-color 0.2s ease;
+	cursor: pointer;
+}
+
+.avatar:hover {
+	border-color: #7c5dfa;
+}
+
+@media (min-width: 1024px) {
+	.sidebar {
+		flex-direction: column;
+		justify-content: space-between;
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 103px;
+		height: 100vh;
+		border-radius: 0 24px 24px 0;
+	}
+
+	.logoWrapper {
+		width: 103px;
+		height: 103px;
+		border-radius: 0 24px 24px 0;
+	}
+
+	.logo {
+		width: 40px;
+		height: 40px;
+	}
+
+	.controls {
+		flex-direction: column;
+	}
+
+	.themeBtn {
+		width: 103px;
+		height: 72px;
+	}
+
+	.divider {
+		width: 100%;
+		height: 1px;
+	}
+
+	.avatarWrapper {
+		width: 103px;
+		height: 88px;
+	}
+
+	.avatar {
+		width: 40px;
+		height: 40px;
+	}
+}
