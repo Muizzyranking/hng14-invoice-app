@@ -1,0 +1,50 @@
+.badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 8px 16px;
+	border-radius: 6px;
+	font-size: 0.8125rem;
+	font-weight: 700;
+	min-width: 104px;
+}
+
+.dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	flex-shrink: 0;
+}
+
+.paid {
+	background-color: rgba(51, 214, 159, 0.1);
+	color: #33d69f;
+}
+.paid .dot {
+	background-color: #33d69f;
+}
+
+.pending {
+	background-color: rgba(255, 143, 0, 0.1);
+	color: #ff8f00;
+}
+.pending .dot {
+	background-color: #ff8f00;
+}
+
+.draft {
+	background-color: rgba(55, 59, 83, 0.1);
+	color: #373b53;
+}
+.draft .dot {
+	background-color: #373b53;
+}
+
+[data-theme="dark"] .draft {
+	background-color: rgba(223, 227, 250, 0.1);
+	color: #dfe3fa;
+}
+[data-theme="dark"] .draft .dot {
+	background-color: #dfe3fa;
+}
