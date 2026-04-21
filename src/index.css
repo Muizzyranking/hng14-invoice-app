@@ -1,40 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
 @import "tailwindcss";
 
-@theme {
-	/* Brand Colors */
-	--color-purple: #7c5dfa;
-	--color-purple-light: #9277ff;
-	--color-purple-dark: #7c5dfa;
-
-	/* UI */
-	--color-navy: #1e2139;
-	--color-navy-dark: #252945;
-	--color-lavender: #dfe3fa;
-	--color-muted: #888eb0;
-	--color-slate: #7e88c3;
-	--color-black: #0c0e16;
-
-	/* Status */
-	--color-red: #ec5757;
-	--color-red-light: #ff9797;
-
-	/* Bg */
-	--color-bg-light: #f8f8fb;
-	--color-bg-dark: #141625;
-
-	/* Typography */
-	--font-sans: "League Spartan", sans-serif;
-
-	/* Font Sizes */
-	--text-heading-l: 2rem; /* 32px */
-	--text-heading-m: 1.5rem; /* 24px */
-	--text-heading-s: 0.9375rem; /* 15px */
-	--text-heading-xs: 0.75rem; /* 12px */
-	--text-body: 0.6875rem; /* 11px */
-}
-
-/* Light Mode */
+/* ── Light Mode ── */
 :root {
 	--bg-page: #f8f8fb;
 	--bg-card: #ffffff;
@@ -46,14 +13,18 @@
 	--text-primary: #0c0e16;
 	--text-secondary: #888eb0;
 	--text-muted: #7e88c3;
-	--text-heading: #0c0e16;
 
 	--border-color: #dfe3fa;
 	--input-border: #dfe3fa;
 	--input-border-focus: #7c5dfa;
+
+	--color-purple: #7c5dfa;
+	--color-purple-light: #9277ff;
+	--color-red: #ec5757;
+	--color-red-light: #ff9797;
 }
 
-/* Dark Mode Variables */
+/* ── Dark Mode ── */
 .dark {
 	--bg-page: #141625;
 	--bg-card: #1e2139;
@@ -65,19 +36,22 @@
 	--text-primary: #ffffff;
 	--text-secondary: #dfe3fa;
 	--text-muted: #888eb0;
-	--text-heading: #ffffff;
 
 	--border-color: #252945;
 	--input-border: #252945;
 	--input-border-focus: #7c5dfa;
 }
 
-* {
+/* ── Reset ── */
+*,
+*::before,
+*::after {
 	margin: 0;
 	padding: 0;
 	box-sizing: border-box;
 }
 
+/* ── Base ── */
 body {
 	font-family: "League Spartan", sans-serif;
 	background-color: var(--bg-page);
@@ -86,4 +60,42 @@ body {
 		background-color 0.3s ease,
 		color 0.3s ease;
 	min-height: 100vh;
+}
+
+#root {
+	min-height: 100vh;
+}
+
+button {
+	font-family: "League Spartan", sans-serif;
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
+input,
+select,
+textarea {
+	font-family: "League Spartan", sans-serif;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
+
+.mobile-only {
+	display: inline;
+}
+.desktop-only {
+	display: none;
+}
+
+@media (min-width: 768px) {
+	.mobile-only {
+		display: none;
+	}
+	.desktop-only {
+		display: inline;
+	}
 }
